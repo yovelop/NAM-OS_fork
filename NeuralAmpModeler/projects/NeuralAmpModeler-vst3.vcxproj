@@ -358,6 +358,7 @@
     <ClInclude Include="..\..\NeuralAmpModelerCore\NAM\activations.h" />
     <ClInclude Include="..\..\NeuralAmpModelerCore\NAM\conv1d.h" />
     <ClInclude Include="..\..\NeuralAmpModelerCore\NAM\convnet.h" />
+    <ClInclude Include="..\..\NeuralAmpModelerCore\NAM\tcn_kan.h" />
     <ClInclude Include="..\..\NeuralAmpModelerCore\NAM\dsp.h" />
     <ClInclude Include="..\..\NeuralAmpModelerCore\NAM\film.h" />
     <ClInclude Include="..\..\NeuralAmpModelerCore\NAM\gating_activations.h" />
@@ -441,6 +442,7 @@
     <ClCompile Include="..\..\NeuralAmpModelerCore\NAM\activations.cpp" />
     <ClCompile Include="..\..\NeuralAmpModelerCore\NAM\conv1d.cpp" />
     <ClCompile Include="..\..\NeuralAmpModelerCore\NAM\convnet.cpp" />
+    <ClCompile Include="..\..\NeuralAmpModelerCore\NAM\tcn_kan.cpp" />
     <ClCompile Include="..\..\NeuralAmpModelerCore\NAM\dsp.cpp">
       <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">$(IntDir)%(RelativeDir)</ObjectFileName>
       <ObjectFileName Condition="'$(Configuration)|$(Platform)'=='Tracer|Win32'">$(IntDir)%(RelativeDir)</ObjectFileName>
